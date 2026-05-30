@@ -12,3 +12,12 @@ wheels/
 
 
 requirement.txt
+
+
+test_image.py
+test_sample.jpg
+
+train_model.py
+
+accident_cnn_model.h5
+*.h5
