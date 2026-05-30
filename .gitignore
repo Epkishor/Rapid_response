@@ -1,23 +1,42 @@
-# Python-generated files
+# Python
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
 
 # Virtual environments
-.venv
+accedentenv/
+accidentenv/
+venv/
+.env/
 
+# Secrets
+.env
+backend/.env
 
-
-requirement.txt
-
-
-test_image.py
-test_sample.jpg
-
-train_model.py
-
-accident_cnn_model.h5
+# ML models and uploads
 *.h5
+*.keras
+models/
+backend/ml_models/
+backend/uploads/
+
+# Datasets
+datasets/images/
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png
+datasets/**/*.mp4
+datasets/**/*.avi
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs
+*.log
+npm-debug.log*

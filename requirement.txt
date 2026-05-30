@@ -1,0 +1,13 @@
+tensorflow
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+flask
+flask-cors
+requests
+python-dotenv
+twilio
+geopy
+pillow

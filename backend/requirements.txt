@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+tensorflow
+numpy
+pandas
+pillow
+python-dotenv
+motor
+pymongo
+twilio
+requests
